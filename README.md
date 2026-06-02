@@ -234,9 +234,6 @@ Processing:
 
 MIT
 
-## Author
-
-Nour Mohamed Zghal
 
 ## Repository
 
