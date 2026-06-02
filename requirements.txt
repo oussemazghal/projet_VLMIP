@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+flask
+requests
+python-multipart
+fpdf2
+Pillow
+python-dotenv
+PyPDF2
+pdf2image
+PyMuPDF
